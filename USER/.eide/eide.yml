@@ -1,0 +1,255 @@
+version: "4.1"
+name: Project
+type: ARM
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: USER
+      files:
+        - path: main.c
+      folders: []
+    - name: CMSIS
+      files: []
+      folders: []
+    - name: CORE
+      files:
+        - path: ../CORE/system_at32f403a_407.c
+        - path: ../CORE/src/at32f403a_407_clock.c
+        - path: ../CORE/src/at32f403a_407_int.c
+        - path: ../CORE/startup_at32f403a_407.s
+      folders: []
+    - name: AT32f403a_FWLIB
+      files:
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_acc.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_adc.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_bpr.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_can.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_crc.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_crm.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_dac.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_debug.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_dma.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_emac.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_exint.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_flash.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_gpio.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_i2c.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_misc.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_pwc.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_rtc.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_sdio.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_spi.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_tmr.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_usart.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_usb.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_wdt.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_wwdt.c
+        - path: ../AT32f403a_FWLIB/src/at32f403a_407_xmc.c
+      folders: []
+    - name: BSP
+      files: []
+      folders: []
+    - name: HARDWARE
+      files:
+        - path: ../HARDWARE/LED/led.c
+        - path: ../HARDWARE/DELAY/delay.c
+        - path: ../HARDWARE/EXINT/exint.c
+        - path: ../HARDWARE/TIMER/timer.c
+        - path: ../HARDWARE/USART/usart.c
+        - path: ../HARDWARE/CAN/can.c
+        - path: ../HARDWARE/DJI_motor/DJI_motor.c
+        - path: ../HARDWARE/PID/pid.c
+        - path: ../HARDWARE/KEY/key.c
+        - path: ../HARDWARE/DMA/dma.c
+        - path: ../HARDWARE/RS485/RS485.c
+        - path: ../HARDWARE/VESC/VESC.c
+        - path: ../HARDWARE/SPI/spi.c
+        - path: ../HARDWARE/hostPC/hostPC.c
+        - path: ../HARDWARE/FSMstate/FSMstate.c
+        - path: ../HARDWARE/DMPower/DMPower.c
+        - path: ../HARDWARE/MecTest/MecTest.c
+        - path: ../HARDWARE/myMATH/maths.c
+        - path: ../HARDWARE/OID_AbsEncoder/OID_AbsEncoder.c
+        - path: ../HARDWARE/CAL/cal.c
+      folders: []
+    - name: FreeRTOS_CORE
+      files:
+        - path: ../FreeRTOS/croutine.c
+        - path: ../FreeRTOS/event_groups.c
+        - path: ../FreeRTOS/list.c
+        - path: ../FreeRTOS/queue.c
+        - path: ../FreeRTOS/stream_buffer.c
+        - path: ../FreeRTOS/tasks.c
+        - path: ../FreeRTOS/timers.c
+      folders: []
+    - name: FreeRTOS_PORTABLE
+      files:
+        - path: ../FreeRTOS/portable/rvds/ARM_CM4F/port.c
+        - path: ../FreeRTOS/portable/memmang/heap_4.c
+      folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 67fa9c76fce147527f2fa8d32e6bfc58
+targets:
+  TEST:
+    cppPreprocessAttrs:
+      defineList:
+        - AT32F403AVGT7
+        - USE_STDPERIPH_DRIVER
+        - AT_START_F403A_V1
+      incList:
+        - ../CORE
+        - ../CORE/inc
+        - ../CMSIS/core_support
+        - ../AT32f403a_FWLIB/inc
+        - ../FreeRTOS/include
+        - ../FreeRTOS/portable/RVDS/ARM_CM4F
+        - ../FreeRTOS/portable/memmang
+        - ../BSP
+        - .
+        - ../HARDWARE/DELAY
+        - ../HARDWARE/LED
+        - ../HARDWARE/TIMER
+        - ../HARDWARE/USART
+        - ../HARDWARE/CAN
+        - ../HARDWARE/EXINT
+        - ../HARDWARE/DJI_motor
+        - ../HARDWARE/PID
+        - ../HARDWARE/KEY
+        - ../HARDWARE/DMA
+        - ../HARDWARE/RS485
+        - ../HARDWARE/VESC
+        - ../HARDWARE/SPI
+        - ../HARDWARE/hostPC
+        - ../HARDWARE/FSMstate
+        - ../HARDWARE/DMPower
+        - ../HARDWARE/MecTest
+        - ../HARDWARE/myMATH
+        - ../HARDWARE/OID_AbsEncoder
+        - ../HARDWARE/CAL
+        - ../HARDWARE/Bluetooth
+        - ../HARDWARE/AGV
+        - .cmsis/include
+        - RTE/_TEST
+      libList: []
+    excludeList: []
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M4
+        floatingPointHardware: single
+        options:
+          version: 4
+          afterBuildTasks: []
+          asm-compiler:
+            defines: []
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            C_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            c99-mode: true
+            one-elf-section-per-function: true
+            optimization: level-2
+            warnings: all-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: false
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            output-format: elf
+            ro-base: "0x08000000"
+            rw-base: "0x20000000"
+            xo-base: ""
+        scatterFilePath: ""
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 3
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x38000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 3
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x100000"
+                startAddr: "0x8000000"
+              tag: IROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: IROM
+        useCustomScatterFile: false
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+    uploader: JLink
