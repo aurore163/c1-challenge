@@ -38,5 +38,10 @@
 #include "cal.h"
 #include "bluetooth.h"
 #include "DMPower.h"
+/* ===== 全局速度变量（原 main.c 第 2-4 行，定义在 main.c）===== */
+extern float setspeed1;
+extern float setspeed2;
+extern float setspeed3;
+
 #endif
 

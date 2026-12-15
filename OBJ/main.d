@@ -76,3 +76,5 @@
 ..\obj\main.o: ..\HARDWARE\OID_AbsEncoder\OID_AbsEncoder.h
 ..\obj\main.o: ..\HARDWARE\CAL\cal.h
 ..\obj\main.o: ..\HARDWARE\Bluetooth\bluetooth.h
+..\obj\main.o: ..\HARDWARE\ChassisApp\chassis_app.h
+..\obj\main.o: ..\HARDWARE\ChassisApp\chassis_app_config.h

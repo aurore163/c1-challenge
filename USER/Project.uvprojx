@@ -339,7 +339,7 @@
               <MiscControls></MiscControls>
               <Define>AT32F403AVGT7,USE_STDPERIPH_DRIVER,AT_START_F403A_V1</Define>
               <Undefine></Undefine>
-              <IncludePath>..\CORE;..\CORE\inc;..\CMSIS\core_support;..\AT32f403a_FWLIB\inc;..\FreeRTOS\include;..\FreeRTOS\portable\RVDS\ARM_CM4F;..\FreeRTOS\portable\memmang;..\BSP;..\USER;..\HARDWARE\DELAY;..\HARDWARE\LED;..\HARDWARE\TIMER;..\HARDWARE\USART;..\HARDWARE\CAN;..\HARDWARE\EXINT;..\HARDWARE\DJI_motor;..\HARDWARE\PID;..\HARDWARE\KEY;..\HARDWARE\DMA;..\HARDWARE\RS485;..\HARDWARE\VESC;..\HARDWARE\SPI;..\HARDWARE\hostPC;..\HARDWARE\FSMstate;..\HARDWARE\DMPower;..\HARDWARE\MecTest;..\HARDWARE\myMATH;..\HARDWARE\OID_AbsEncoder;..\HARDWARE\CAL;..\HARDWARE\Bluetooth;..\HARDWARE\AGV;..\HARDWARE\AD7190</IncludePath>
+              <IncludePath>..\CORE;..\CORE\inc;..\CMSIS\core_support;..\AT32f403a_FWLIB\inc;..\FreeRTOS\include;..\FreeRTOS\portable\RVDS\ARM_CM4F;..\FreeRTOS\portable\memmang;..\BSP;..\USER;..\HARDWARE\DELAY;..\HARDWARE\LED;..\HARDWARE\TIMER;..\HARDWARE\USART;..\HARDWARE\CAN;..\HARDWARE\EXINT;..\HARDWARE\DJI_motor;..\HARDWARE\PID;..\HARDWARE\KEY;..\HARDWARE\DMA;..\HARDWARE\RS485;..\HARDWARE\VESC;..\HARDWARE\SPI;..\HARDWARE\hostPC;..\HARDWARE\FSMstate;..\HARDWARE\DMPower;..\HARDWARE\MecTest;..\HARDWARE\myMATH;..\HARDWARE\OID_AbsEncoder;..\HARDWARE\CAL;..\HARDWARE\Bluetooth;..\HARDWARE\AGV;..\HARDWARE\AD7190;..\HARDWARE\ChassisApp</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -387,6 +387,16 @@
               <FileName>main.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\main.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>ChassisApp</GroupName>
+          <Files>
+            <File>
+              <FileName>chassis_app.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\ChassisApp\chassis_app.c</FilePath>
             </File>
           </Files>
         </Group>
